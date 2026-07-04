@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 0 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --primary-hover: 0 100% 40%;
+
+    --secondary: 0 0% 7%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 13%;
+    --muted-foreground: 0 0% 67%;
+
+    --accent: 0 0% 10%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 100% 50%;
+    --input: 0 0% 13%;
+    --ring: 0 100% 50%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 7%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 0 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 10%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 13%;
+    --sidebar-ring: 0 100% 50%;
+
+    /* Gym specific */
+    --gym-bg: 0 0% 0%;
+    --gym-bg-secondary: 0 0% 7%;
+    --gym-card: 0 0% 10%;
+    --gym-red: 0 100% 50%;
+    --gym-red-hover: 0 100% 40%;
+    --gym-text: 0 0% 100%;
+    --gym-muted: 0 0% 67%;
+    --gym-border: 0 100% 50%;
+
+    --glow-red: 0_0_20px_rgba(255,0,0,0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glow-red {
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+  }
+  .glow-red-sm {
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+  }
+  .border-red-glow {
+    border: 1px solid rgba(255, 0, 0, 0.5);
+  }
+  .text-gradient-red {
+    background: linear-gradient(135deg, #ff0000, #cc0000);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .bg-gym-card {
+    background-color: #1a1a1a;
+  }
+  .bg-gym-secondary {
+    background-color: #111111;
+  }
+}
+.input {
+  @apply w-full px-4 py-3 rounded-xl bg-black/40 text-white border border-zinc-700 focus:border-red-500 focus:outline-none;
+}
+
+.card {
+  @apply bg-zinc-900/80 rounded-xl p-6 border border-red-500/20 shadow-lg;
+}
+
+.card-title {
+  @apply text-xl font-semibold text-white;
+}
